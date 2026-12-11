@@ -161,12 +161,93 @@ h2{margin:0 0 8px;font-size:20px}
   .topbar #btnMenu{display:inline-block}
   .streak-hero .big{font-size:28px}
 }
+/* ===== Lịch trình ===== */
+.sb-nav{padding:0 10px 6px}.sb-nav button{width:100%;text-align:left}
+.muted{color:var(--muted);font-size:13px}
+.sc-tabs{display:flex;gap:4px;background:var(--panel2);padding:4px;border-radius:12px}
+.sc-tabs button{flex:1;border:none;background:transparent;font-weight:600;min-height:36px}
+.sc-tabs button.active{background:var(--panel);color:var(--accent);box-shadow:var(--shadow)}
+.sc-bar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:10px}
+.sc-bar .sc-title{flex:1;min-width:140px;text-align:center}
+.sc-bar button{min-height:36px}
+input.sc-date{width:auto;min-height:36px;padding:4px 8px}
+.sc-filters{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px}
+.sc-filters select{width:auto;min-width:150px;max-width:100%;margin:0}
+.sc-up{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.sc-row{border-left:4px solid var(--c,transparent);border-radius:0 10px 10px 0}
+.st-done,.st-late{--c:var(--done)}.st-overdue{--c:var(--fail)}.st-today{--c:var(--warn)}.st-upcoming,.st-doing{--c:var(--accent)}
+.sc-week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;margin-bottom:14px}
+.sc-wd{background:var(--panel);border:1px solid var(--border);border-top:4px solid var(--border);border-radius:12px;padding:8px;min-width:0}
+.sc-wd.l1{border-top-color:var(--accent)}.sc-wd.l2{border-top-color:var(--warn)}.sc-wd.l3{border-top-color:var(--fail)}
+.sc-wd.today{box-shadow:0 0 0 2px var(--accent)}
+.sc-wh{display:flex;justify-content:space-between;align-items:center;gap:6px;width:100%;border:none;background:transparent;padding:2px 0;min-height:30px}
+.sc-wb{display:flex;flex-direction:column;gap:4px;margin-top:6px}
+.sc-mini{display:flex;gap:6px;align-items:center;font-size:13px;cursor:pointer;padding:3px 6px;border-radius:8px;background:var(--panel2);min-width:0}
+.sc-mini .dot{width:8px;height:8px;border-radius:50%;background:var(--c,var(--muted));flex:none}
+.sc-mini .tx{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sc-mini.isdone .tx{text-decoration:line-through;color:var(--muted)}
+.sc-mini.st-doing{background:transparent;border:1px dashed var(--border);color:var(--muted)}
+.sc-month{display:grid;grid-template-columns:44px repeat(7,minmax(0,1fr));gap:4px;margin-bottom:14px}
+.sc-month .dow{text-align:center;color:var(--muted);font-size:12px}
+.sc-wk{border:none;background:transparent;color:var(--accent);font-size:12px;font-weight:700;padding:0;min-height:0}
+.sc-mc{min-height:84px;background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:4px 5px;cursor:pointer;overflow:hidden;min-width:0}
+.sc-mc.empty{background:transparent;border-color:transparent;cursor:default}
+.sc-mc.sel{background:var(--accent-soft)}
+.sc-mc.today{box-shadow:0 0 0 2px var(--accent)}
+.sc-mc.st-done{border-color:var(--done)}
+.sc-mc.st-overdue{border-color:var(--fail);background:rgba(239,91,91,.10)}
+.sc-mc.st-today{border-color:var(--warn);background:rgba(255,138,61,.10)}
+.sc-mc.st-upcoming{border-color:var(--accent)}
+.mc-h{display:flex;justify-content:space-between;align-items:center;font-size:13px}
+.mc-n{font-size:11px;font-weight:700;background:var(--accent);color:#fff;border-radius:999px;padding:0 6px}
+.mc-n.heavy{background:var(--fail)}
+.mc-titles{margin-top:3px;display:flex;flex-direction:column;gap:2px}
+.mc-t{font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-left:3px solid var(--c,var(--muted));padding-left:4px}
+.mc-t.st-done,.mc-t.st-late{text-decoration:line-through;color:var(--muted)}
+.mc-more,.mc-sp{font-size:11px;color:var(--muted)}
+.sc-chart{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:6px;height:170px;margin-top:8px}
+.sc-col{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;cursor:pointer;min-width:0}
+.sc-col .bw{width:100%;max-width:34px;flex:1;background:var(--panel2);border-radius:8px 8px 4px 4px;display:flex;align-items:flex-end;overflow:hidden}
+.sc-col .bw i{display:block;width:100%;background:var(--done)}
+.sc-col .v{font-size:11px;color:var(--muted)}.sc-col .l{font-size:12px;font-weight:600}
+.sc-years{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-bottom:14px}
+.sc-ym{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:10px 12px;cursor:pointer}
+.sc-ym.cur{box-shadow:0 0 0 2px var(--accent)}
+.sc-ym .big{font-size:20px;font-weight:800}
+.sc-kv{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px solid var(--border);font-size:14px}.sc-kv span{color:var(--muted)}
+.sc-acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+@media (max-width:820px){
+  .sc-week{grid-template-columns:1fr}
+  .sc-month{grid-template-columns:30px repeat(7,minmax(0,1fr));gap:3px}
+  .sc-mc{min-height:56px;padding:3px}
+  .mc-titles{display:none}
+  .sc-years{grid-template-columns:repeat(2,1fr)}
+  .sc-chart{gap:3px}
+  .sc-filters{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}
+  .sc-filters .chip,.sc-filters select{flex:none;white-space:nowrap}
+}
+
+.badge.clk{background:var(--accent);color:#fff}
+.sc-tl{position:relative;margin:4px 8px 8px}
+.sc-hr{position:absolute;left:0;right:0;border-top:1px solid var(--border)}
+.sc-hr span{position:absolute;top:-8px;left:0;width:40px;font-size:11px;color:var(--muted);background:var(--panel)}
+.sc-ev{position:absolute;box-sizing:border-box;display:flex;gap:6px;align-items:flex-start;padding:3px 6px;border-radius:8px;background:var(--panel2);border-left:4px solid var(--c,var(--accent));overflow:hidden;font-size:13px;line-height:1.25;z-index:1}
+.sc-ev input{margin-top:2px;flex:none}
+.sc-ev .evb{cursor:pointer;min-width:0}
+.sc-ev .evb b{font-weight:700}
+.sc-ev .evb em{color:var(--fail);font-style:normal}
+.sc-ev.isdone .evb span{text-decoration:line-through;color:var(--muted)}
+.sc-now{position:absolute;left:40px;right:0;border-top:2px solid var(--fail);z-index:2;pointer-events:none}
+.sc-now i{position:absolute;left:-5px;top:-6px;width:9px;height:9px;border-radius:50%;background:var(--fail)}
+
+.sc-add{margin:0 0 10px;width:100%}
 </style>
 </head>
 <body>
 <div id="app">
   <aside id="sidebar">
     <div class="sb-head">📓 Notebook</div>
+    <div class="sb-nav"><button id="btnSched">📅 Lịch trình</button></div>
     <div id="tree"></div>
     <div class="sb-foot">
       <button class="primary wide" id="btnAddRoot">＋ Thư mục gốc</button>
@@ -380,6 +461,140 @@ const Engine = {
     n.sched = {start, days};
     if (n.done && !S.doneOn[id]) S.doneOn[id] = today;
     return {ok: true};
+  },
+  /* Giờ trong ngày (tùy chọn): n.time 'HH:MM' = giờ bắt đầu (việc kế hoạch: giờ trong ngày hạn chót), n.dur = số phút.
+     Không có giờ = "cả ngày". Chỉ là thông tin hiển thị/sắp xếp, KHÔNG ảnh hưởng Streak. */
+  /* Việc thường (không hằng ngày, không kế hoạch) được xếp vào MỘT ngày cụ thể: n.at = 'YYYY-MM-DD' (+ giờ tùy chọn).
+     Chỉ để hiển thị trong Lịch trình; KHÔNG vào required nên không ảnh hưởng Streak. date rỗng = gỡ khỏi lịch. */
+  setTaskAt(S, id, date, time, dur) {
+    const n = S.nodes[id]; if (!n || n.type !== 'task') return {ok: false, reason: 'invalid'};
+    if (!date) { delete n.at; delete n.time; delete n.dur; return {ok: true}; }
+    if (!DateUtil.valid(date)) return {ok: false, reason: 'invalid'};
+    const r = Engine.setTaskClock(S, id, time || '', dur); if (!r.ok) return r;
+    n.at = date; return {ok: true};
+  },
+  setTaskClock(S, id, time, dur) {
+    const n = S.nodes[id]; if (!n || n.type !== 'task') return {ok: false, reason: 'invalid'};
+    if (!time) { delete n.time; delete n.dur; return {ok: true}; }
+    if (!/^([01]\d|2[0-3]):[0-5]\d$/.test(time)) return {ok: false, reason: 'invalid'};
+    dur = Math.floor(+dur || 0);
+    if (dur && (dur < 5 || dur > 1440)) return {ok: false, reason: 'invalid'};
+    n.time = time; if (dur) n.dur = dur; else delete n.dur;
+    return {ok: true};
+  }
+};
+/* Sched: lịch trình Ngày/Tuần/Tháng/Năm. THUẦN HÀM trên S, không lưu dữ liệu riêng → luôn khớp Notebook.
+   - việc hằng ngày: mỗi ngày (ngày đã qua chỉ khi ảnh chụp required của ngày đó có việc này);
+   - việc kế hoạch: tính vào ngày HẠN CHÓT (đúng quy tắc Streak); các ngày trước hạn chỉ là "đang thực hiện" (không tính tổng). */
+Object.assign(DateUtil, {
+  dowIdx(d) { return (new Date(d + 'T00:00:00Z').getUTCDay() + 6) % 7; },
+  weekStart(d) { return DateUtil.add(d, -DateUtil.dowIdx(d)); },
+  daysInMonth(d) { const p = d.split('-').map(Number); return new Date(Date.UTC(p[0], p[1], 0)).getUTCDate(); },
+  addMonths(d, k) {
+    const p = d.split('-').map(Number), t = p[0] * 12 + (p[1] - 1) + k, y = Math.floor(t / 12), m = t % 12;
+    const dim = new Date(Date.UTC(y, m + 1, 0)).getUTCDate();
+    return String(y).padStart(4, '0') + '-' + String(m + 1).padStart(2, '0') + '-' + String(Math.min(p[2], dim)).padStart(2, '0');
+  },
+  isoWeek(d) { const t = DateUtil.add(d, 3 - DateUtil.dowIdx(d)); return Math.floor(DateUtil.diff(t.slice(0, 4) + '-01-01', t) / 7) + 1; }
+});
+const Sched = {
+  MAX_DAY_LOAD: 8,
+  isDone(o) { return o.state === 'done' || o.state === 'late'; },
+  prepare(S) {
+    const all = Object.values(S.nodes).sort((a, b) => a.order - b.order);
+    return {
+      plan: all.filter(n => Engine.isPlanTask(S, n) && DateUtil.valid(n.sched.start) && n.sched.days >= 1),
+      daily: all.filter(n => n.type === 'task' && n.daily),
+      once: all.filter(n => n.type === 'task' && !n.daily && !Engine.hasSched(n) && typeof n.at === 'string' && DateUtil.valid(n.at))
+    };
+  },
+  hm(t) { return +t.slice(0, 2) * 60 + +t.slice(3); },
+  clock(o) {
+    if (!o.time) return '';
+    if (!o.dur) return o.time;
+    const e = Math.min(1439, Sched.hm(o.time) + o.dur);
+    return o.time + '–' + String(Math.floor(e / 60)).padStart(2, '0') + ':' + String(e % 60).padStart(2, '0');
+  },
+  /* xếp các việc có giờ thành cột không chồng nhau (như Google Calendar) */
+  layout(list) {
+    const ev = list.filter(o => o.time).map(o => { const s = Sched.hm(o.time); return {o, s, e: Math.min(1440, s + (o.dur || 60))}; })
+      .sort((a, b) => a.s - b.s || a.e - b.e);
+    const colEnd = []; let clEnd = -1, st = 0;
+    ev.forEach((x, i) => {
+      if (x.s >= clEnd) { for (let k = st; k < i; k++) ev[k].cols = colEnd.length; colEnd.length = 0; st = i; clEnd = -1; }
+      let c = colEnd.findIndex(t => t <= x.s); if (c < 0) c = colEnd.length;
+      colEnd[c] = x.e; x.col = c; clEnd = Math.max(clEnd, x.e);
+    });
+    for (let k = st; k < ev.length; k++) ev[k].cols = colEnd.length;
+    return ev;
+  },
+  cmp(a, b) {
+    if ((a.time || '') !== (b.time || '')) return (a.time || '') < (b.time || '') ? -1 : 1;
+    if (a.start !== b.start) return a.start < b.start ? -1 : 1;
+    if (a.kind !== b.kind) return a.kind === 'plan' ? -1 : 1;
+    return a.n.order - b.n.order;
+  },
+  /* due = việc đến hạn/cần làm trong ngày d (tính vào tổng); span = việc nhiều ngày đang thực hiện (chỉ hiển thị) */
+  day(S, P, today, d) {
+    const due = [], span = [];
+    for (const n of P.plan) {
+      const st = n.sched.start, en = Engine.tEnd(n);
+      if (d < st || d > en) continue;
+      const o = {id: n.id, n, kind: 'plan', date: d, start: st, end: en, days: n.sched.days, k: DateUtil.diff(st, d) + 1, time: d === en ? (n.time || '') : '', dur: n.dur || 0};
+      if (d === en) {
+        const dn = S.doneOn[n.id];
+        o.state = n.done ? ((dn && dn > d) ? 'late' : 'done') : d < today ? 'overdue' : d === today ? 'today' : 'upcoming';
+        due.push(o);
+      } else { o.state = n.done ? 'done' : 'doing'; span.push(o); }
+    }
+    for (const n of P.daily) {
+      const l = S.log[d], dn = !!(l && l[n.id]);
+      const o = {id: n.id, n, kind: 'daily', date: d, start: d, end: d, days: 1, k: 1, time: n.time || '', dur: n.dur || 0};
+      if (d < today) { const rq = S.required[d]; if (!rq || rq.indexOf(n.id) < 0) continue; o.state = dn ? 'done' : 'overdue'; }
+      else o.state = dn ? 'done' : d === today ? 'today' : 'upcoming';
+      due.push(o);
+    }
+    for (const n of P.once) {
+      if (n.at !== d) continue;
+      due.push({id: n.id, n, kind: 'once', date: d, start: d, end: d, days: 1, k: 1, time: n.time || '', dur: n.dur || 0,
+        state: n.done ? 'done' : d < today ? 'overdue' : d === today ? 'today' : 'upcoming'});
+    }
+    due.sort(Sched.cmp); span.sort(Sched.cmp);
+    return {due, span};
+  },
+  tally(list) {
+    let done = 0, overdue = 0;
+    for (const o of list) { if (Sched.isDone(o)) done++; else if (o.state === 'overdue') overdue++; }
+    return {total: list.length, done, pending: list.length - done, overdue};
+  },
+  under(S, id, folder) { let p = S.nodes[id] && S.nodes[id].parentId; while (p) { if (p === folder) return true; p = S.nodes[p] && S.nodes[p].parentId; } return false; },
+  pred(S, filter, folder) {
+    return o => {
+      if (folder && !Sched.under(S, o.id, folder)) return false;
+      if (filter === 'pending') return !Sched.isDone(o);
+      if (filter === 'done') return Sched.isDone(o);
+      if (filter === 'overdue') return o.state === 'overdue';
+      return true;
+    };
+  },
+  upcoming(S, P, today, n) {
+    const out = [];
+    for (let i = 0; i < n; i++) {
+      const d = DateUtil.add(today, i), x = Sched.day(S, P, today, d);
+      const c = x.due.filter(o => o.state === 'today' || o.state === 'upcoming').length;
+      if (c) out.push({date: d, n: c, heavy: x.due.length > Sched.MAX_DAY_LOAD});
+    }
+    return out;
+  },
+  overdueTasks(S, P, today) { return P.plan.filter(n => !n.done && Engine.tEnd(n) < today); },
+  year(S, P, today, y, pred) {
+    const ys = String(y).padStart(4, '0'), out = [];
+    for (let m = 1; m <= 12; m++) {
+      const ms = ys + '-' + String(m).padStart(2, '0'), dim = DateUtil.daysInMonth(ms + '-01'), list = [];
+      for (let d = 1; d <= dim; d++) Sched.day(S, P, today, ms + '-' + String(d).padStart(2, '0')).due.forEach(o => { if (pred(o)) list.push(o); });
+      out.push(Sched.tally(list));
+    }
+    return out;
   }
 };
 /*LOGIC_END*/
@@ -550,6 +765,8 @@ function menuFor(id) {
     sheet('☑ ' + n.title, [
       {label: n.daily ? '🔁 Tắt chế độ hằng ngày' : '🔁 Chuyển thành hằng ngày', fn: () => toggleDaily(id)},
       inPlan && !n.daily ? {label: n.sched ? '⏱ Thời gian / gia hạn' : '⏱ Lên lịch cho việc này', fn: () => editTaskTime(id)} : null,
+      !n.daily && !n.sched ? {label: n.at ? '📅 Đổi ngày / giờ (' + fmt(n.at) + ')' : '📅 Lên lịch (ngày / giờ)', fn: () => editTaskAt(id)} : null,
+      n.daily || n.sched ? {label: n.time ? '🕒 Đổi giờ (' + n.time + ')' : '🕒 Đặt giờ', fn: () => editTaskClock(id)} : null,
       ...common]);
   }
 }
@@ -575,7 +792,8 @@ function renderChips() {
     ids.length ? h('span', {class: 'chip'}, `📅 Hôm nay ${dn}/${ids.length}`) : null,
     h('span', {class: 'spacer'}),
     h('span', {class: 'chip btn' + (view === 'notes' ? ' active' : ''), onclick: () => { view = 'notes'; render(); }}, '📓 Notebook'),
-    h('span', {class: 'chip btn' + (view === 'streak' ? ' active' : ''), onclick: () => { view = 'streak'; render(); }}, '🔥 Streak'));
+    h('span', {class: 'chip btn' + (view === 'streak' ? ' active' : ''), onclick: () => { view = 'streak'; render(); }}, '🔥 Streak'),
+    h('span', {class: 'chip btn' + (view === 'schedule' ? ' active' : ''), onclick: () => { view = 'schedule'; render(); }}, '📅 LỊCH TRÌNH'));
 }
 function renderTree() {
   const box = $('#tree'); box.replaceChildren();
@@ -615,6 +833,8 @@ function buildRow(n, depth) {
     if (mode) el.append(taskCheck(n)); else el.append(h('span', {class: 'ico'}, '▫️'));
     el.append(h('span', {class: 'title'}, n.title));
     el.append(h('button', {class: 'badge' + (n.daily ? ' daily' : ''), style: 'border:none;cursor:pointer', title: 'Bật/tắt hằng ngày', onclick: () => toggleDaily(n.id)}, n.daily ? '🔁 Hằng ngày' : '🔁'));
+    if (n.time && (n.daily || n.sched)) el.append(h('span', {class: 'badge clk'}, '🕒 ' + n.time));
+    if (n.at && !n.daily && !n.sched) el.append(h('span', {class: 'badge clk', title: 'Đã xếp vào Lịch trình'}, '📅 ' + fmtS(n.at) + (n.time ? ' ' + n.time : '')));
   }
   el.append(h('button', {class: 'more', 'aria-label': 'Tùy chọn', onclick: () => menuFor(n.id)}, '⋯'));
   return el;
@@ -818,6 +1038,7 @@ function ptaskRow(t, fid, wc) {
     unscheduled: ['', '📌 Chưa lên lịch'], daily: ['up', '🔁 Hằng ngày']
   }[s];
   meta.append(h('span', {class: 'badge ' + B[0]}, B[1]));
+  if (t.time) meta.append(h('span', {class: 'badge clk'}, '🕒 ' + t.time));
   if (t.parentId !== fid) meta.append(h('span', {class: 'badge'}, '📁 ' + S.nodes[t.parentId].title));
   if (s === 'overdue') meta.append(h('button', {class: 'mini', onclick: () => editTaskTime(t.id)}, '⏱ Gia hạn'));
   return h('div', {class: 'row ptask' + (dn ? ' isdone' : '') + (s === 'overdue' ? ' overdue' : ''), 'data-id': t.id},
@@ -925,6 +1146,295 @@ function renderPlan(box, fid) {
   box.append(card);
 }
 
+/* ---------- Lịch trình (Ngày | Tuần | Tháng | Năm) ---------- */
+let sc = {mode: 'day', date: null, filter: 'all', folder: ''}, scUpOpen = null;
+const SC_MODES = [['day', 'Ngày'], ['week', 'Tuần'], ['month', 'Tháng'], ['year', 'Năm']];
+const SC_FILTERS = [['all', 'Tất cả'], ['pending', 'Chưa hoàn thành'], ['done', 'Đã hoàn thành'], ['overdue', 'Quá hạn']];
+const DOWF = ['Chủ nhật', 'Thứ Hai', 'Thứ Ba', 'Thứ Tư', 'Thứ Năm', 'Thứ Sáu', 'Thứ Bảy'];
+const fmtS = d => d.slice(8) + '/' + d.slice(5, 7);
+const pad2 = n => String(n).padStart(2, '0');
+const scName = o => S.nodes[o.id].title;
+const scCan = o => o.kind === 'once' ? true : o.kind === 'daily' ? o.date === today : o.start <= today;
+function scBadge(o) {
+  const m = {
+    done: ['ok', '✅ Hoàn thành'], late: ['ok', '✅ Xong trễ'],
+    today: scLate(o) ? ['over', '⏰ Quá giờ'] : ['today', o.kind === 'plan' ? '⏰ Hạn hôm nay' : '⏰ Hôm nay'],
+    upcoming: ['up', '⏳ Sắp tới'], doing: ['up', '🟡 Đang thực hiện'],
+    overdue: ['over', o.kind === 'plan' ? `⚠️ QUÁ HẠN ${DateUtil.diff(o.end, today)} ngày` : o.kind === 'once' ? `⚠️ Quá hạn ${DateUtil.diff(o.end, today)} ngày` : '⚠️ Bỏ lỡ']
+  }[o.state];
+  return h('span', {class: 'badge ' + m[0]}, m[1]);
+}
+const nowHM = () => new Intl.DateTimeFormat('en-GB', {timeZone: 'Asia/Ho_Chi_Minh', hour: '2-digit', minute: '2-digit', hourCycle: 'h23'}).format(new Date());
+const scLate = o => o.state === 'today' && !!o.time && o.date === today && Sched.clock(o).slice(-5) < nowHM();
+function scTime(o) {
+  const ck = Sched.clock(o) ? ' · 🕒 ' + Sched.clock(o) : '';
+  if (o.kind === 'daily') return '🔁 Lặp lại mỗi ngày' + ck;
+  if (o.kind === 'once') return '📌 Việc một lần' + ck;
+  if (o.state !== 'doing' && o.days === 1 && ck) return `⏱ Hạn chót ${fmt(o.end)}${ck}`;
+  if (o.state === 'doing') return `Ngày ${o.k}/${o.days} · ${fmt(o.start)} → ${fmt(o.end)} · hạn chót ${fmt(o.end)}`;
+  return o.days > 1 ? `🗓 ${fmt(o.start)} → ${fmt(o.end)} (${o.days} ngày) · hạn chót ${fmt(o.end)}${ck}` : `⏱ Hạn chót ${fmt(o.end)}`;
+}
+function scRow(o) {
+  const n = S.nodes[o.id], dn = Sched.isDone(o) || (o.state === 'doing' && !!n.done);
+  const cb = h('input', {type: 'checkbox', 'aria-label': 'Hoàn thành'}); cb.checked = dn;
+  if (!scCan(o)) { cb.disabled = true; cb.title = o.kind === 'daily' ? 'Việc hằng ngày chỉ đánh dấu được trong ngày hôm nay' : `Chưa đến ngày bắt đầu (${fmt(o.start)})`; }
+  cb.addEventListener('change', () => toggleTask(o.id));
+  const p = path(o.id).slice(0, -1).map(x => x.title).join(' / ') || 'Gốc';
+  return h('div', {class: 'row ptask sc-row st-' + o.state + (dn ? ' isdone' : ''), 'data-id': o.id, 'data-date': o.date},
+    cb, h('div', {class: 'body'}, h('div', {class: 'title', style: 'cursor:pointer', onclick: () => scDetail(o)}, n.title),
+      h('div', {class: 'pt-meta'}, o.time ? h('span', {class: 'badge clk'}, '🕒 ' + o.time) : null, scBadge(o), h('span', {}, scTime(o)), h('span', {class: 'badge'}, '📁 ' + p))));
+}
+function scMini(o) {
+  const dn = Sched.isDone(o);
+  return h('div', {class: 'sc-mini st-' + o.state + (dn ? ' isdone' : ''), 'data-id': o.id, title: scName(o), onclick: () => scDetail(o)},
+    h('span', {class: 'dot'}), h('span', {class: 'tx'}, (o.state === 'doing' ? '↪ ' : '') + (o.time ? o.time + ' ' : '') + scName(o)));
+}
+function scOpenNote(n) {
+  cur = n.parentId; view = 'notes'; query = ''; $('#search').value = ''; render();
+  const el = document.querySelector(`[data-id="${n.id}"]`); if (el) { el.scrollIntoView({block: 'center'}); el.classList.add('flash'); }
+}
+function scDetail(o) {
+  const n = S.nodes[o.id]; if (!n) return;
+  const p = path(o.id).slice(0, -1).map(x => x.title).join(' / ') || 'Gốc';
+  const kv = (k, v) => h('div', {class: 'sc-kv'}, h('span', {}, k), h('b', {}, v));
+  const rows = [kv('Thư mục', p), kv('Loại', o.kind === 'daily' ? '🔁 Việc hằng ngày' : o.kind === 'once' ? '📌 Việc một lần' : '🗓 Việc trong kế hoạch dài hạn'), kv('Ngày xem', fmt(o.date))];
+  if (o.kind === 'plan') {
+    rows.push(kv('Ngày bắt đầu', fmt(o.start)), kv('Thời gian thực hiện', `${o.days} ngày`), kv('Hạn chót', fmt(o.end)));
+    if (o.state === 'doing') rows.push(kv('Tiến độ thời gian', `Ngày ${o.k}/${o.days}`));
+    if (n.done && S.doneOn[o.id]) rows.push(kv('Hoàn thành ngày', fmt(S.doneOn[o.id])));
+  }
+  if (o.time) rows.push(kv('Giờ', Sched.clock(o)));
+  rows.push(kv('Trạng thái', scBadge(o)));
+  const can = scCan(o), isDone = Sched.isDone(o) || (o.state === 'doing' && !!n.done);
+  openModal(h('div', {class: 'dlg'}, h('h3', {}, n.title), rows,
+    !can ? h('div', {class: 'hint'}, o.kind === 'daily' ? 'Việc hằng ngày chỉ đánh dấu được trong ngày hôm nay.' : `Chưa đến ngày bắt đầu (${fmt(o.start)}).`) : null,
+    h('div', {class: 'sc-acts'},
+      h('button', {class: 'primary', disabled: !can, onclick: () => { closeModal(); toggleTask(o.id); }}, isDone ? '↩ Bỏ hoàn thành' : '☑ Đánh dấu hoàn thành'),
+      o.kind === 'once' ? h('button', {onclick: () => { closeModal(); editTaskAt(o.id); }}, '📅 Đổi ngày / giờ')
+        : h('button', {onclick: () => { closeModal(); editTaskClock(o.id); }}, o.time ? '🕒 Đổi giờ' : '🕒 Đặt giờ'),
+      o.kind === 'plan' ? h('button', {onclick: () => { closeModal(); editTaskTime(o.id); }}, '⏱ Sửa thời gian') : null,
+      h('button', {onclick: () => { closeModal(); scOpenNote(n); }}, '📓 Mở trong Notebook'),
+      h('button', {onclick: closeModal}, 'Đóng'))));
+}
+const endOf = n => n.time && n.dur ? Sched.clock({time: n.time, dur: n.dur}).slice(-5) : '';
+/* đổi (giờ bắt đầu, giờ kết thúc) → số phút; trả null nếu kết thúc không sau bắt đầu */
+const durOf = (st, en) => { if (!en) return 0; if (!st) return null; const d = Sched.hm(en) - Sched.hm(st); return d > 0 ? d : null; };
+function editTaskAt(id, presetDate) {
+  const n = S.nodes[id]; if (!n) return;
+  const di = h('input', {type: 'date', value: n.at || presetDate || today, 'aria-label': 'Ngày'});
+  const ti = h('input', {type: 'time', value: n.time || '', 'aria-label': 'Giờ bắt đầu'});
+  const te = h('input', {type: 'time', value: endOf(n), 'aria-label': 'Giờ kết thúc'});
+  const save = clear => {
+    const dur = clear ? 0 : durOf(ti.value, te.value);
+    if (dur === null) { toast('Giờ kết thúc phải sau giờ bắt đầu'); return; }
+    const r = Engine.setTaskAt(S, id, clear ? '' : di.value, clear ? '' : ti.value, dur);
+    if (!r.ok) { toast('Hãy chọn ngày / giờ hợp lệ'); return; }
+    closeModal(); commit(); toast(clear ? 'Đã gỡ khỏi Lịch trình' : '📅 Đã xếp vào ' + fmt(di.value) + (ti.value ? ' lúc ' + ti.value : ''));
+  };
+  openModal(h('div', {class: 'dlg'}, h('h3', {}, '📅 Lên lịch: ' + n.title),
+    h('div', {class: 'hint'}, 'Việc một lần: hiện trong Lịch trình vào đúng ngày/giờ này. Không ảnh hưởng Streak.'),
+    h('label', {class: 'chk'}, 'Ngày ', di), h('label', {class: 'chk'}, 'Bắt đầu ', ti), h('label', {class: 'chk'}, 'Kết thúc ', te),
+    h('div', {class: 'acts'}, h('button', {onclick: closeModal}, 'Hủy'), n.at ? h('button', {onclick: () => save(true)}, 'Gỡ khỏi lịch') : null, h('button', {class: 'primary', onclick: () => save(false)}, 'Lưu'))));
+}
+function scAddQuick(date) {
+  const ti = h('input', {type: 'text', placeholder: 'Tên công việc…', maxlength: '200', 'aria-label': 'Tên công việc'});
+  const sel = h('select', {'aria-label': 'Thư mục'}, h('option', {value: ''}, '📚 Gốc (không thư mục)'));
+  const walk = (pid, depth) => kids(pid).filter(k => k.type === 'folder' && !k.plan).forEach(f => { sel.append(h('option', {value: f.id}, '  '.repeat(depth) + '📁 ' + f.title)); walk(f.id, depth + 1); });
+  walk(null, 0); if (cur && S.nodes[cur] && !S.nodes[cur].plan) sel.value = cur;
+  const tm = h('input', {type: 'time', 'aria-label': 'Giờ bắt đầu'}), tk = h('input', {type: 'time', 'aria-label': 'Giờ kết thúc'});
+  const ok = () => {
+    const t = ti.value.trim(); if (!t) { ti.focus(); return; }
+    if (tm.value && !/^([01]\d|2[0-3]):[0-5]\d$/.test(tm.value)) { toast('Giờ không hợp lệ'); return; }
+    const dur = durOf(tm.value, tk.value); if (dur === null) { toast('Giờ kết thúc phải sau giờ bắt đầu'); return; }
+    const id = Engine.addNode(S, sel.value || null, 'task', t.slice(0, 200), {uid, today});
+    Engine.setTaskAt(S, id, date, tm.value, dur);
+    closeModal(); commit(); toast('📅 Đã thêm vào ' + fmt(date));
+  };
+  openModal(h('div', {class: 'dlg'}, h('h3', {}, '➕ Thêm việc ngày ' + fmt(date)), ti, h('label', {class: 'chk'}, 'Bắt đầu ', tm), h('label', {class: 'chk'}, 'Kết thúc ', tk), sel,
+    h('div', {class: 'acts'}, h('button', {onclick: closeModal}, 'Hủy'), h('button', {class: 'primary', onclick: ok}, 'Thêm'))));
+  setTimeout(() => ti.focus(), 30);
+}
+function editTaskClock(id) {
+  const n = S.nodes[id]; if (!n) return;
+  const ti = h('input', {type: 'time', value: n.time || '', 'aria-label': 'Giờ bắt đầu'});
+  const te = h('input', {type: 'time', value: endOf(n), 'aria-label': 'Giờ kết thúc'});
+  const save = clear => {
+    const dur = clear ? 0 : durOf(ti.value, te.value);
+    if (dur === null) { toast('Giờ kết thúc phải sau giờ bắt đầu'); return; }
+    const r = Engine.setTaskClock(S, id, clear ? '' : ti.value, dur);
+    if (!r.ok) { toast('Hãy nhập giờ hợp lệ'); return; }
+    closeModal(); commit(); toast(clear || !ti.value ? 'Đã bỏ giờ (cả ngày)' : 'Đã đặt giờ ' + ti.value);
+  };
+  openModal(h('div', {class: 'dlg'}, h('h3', {}, '🕒 Giờ: ' + n.title),
+    h('div', {class: 'hint'}, n.daily ? 'Giờ áp dụng cho mọi ngày của việc hằng ngày.' : 'Giờ áp dụng trong ngày hạn chót. Không đặt giờ = việc "cả ngày". Giờ không ảnh hưởng Streak.'),
+    h('label', {class: 'chk'}, 'Bắt đầu ', ti), h('label', {class: 'chk'}, 'Kết thúc ', te),
+    h('div', {class: 'acts'}, h('button', {onclick: closeModal}, 'Hủy'), n.time ? h('button', {onclick: () => save(true)}, 'Bỏ giờ') : null, h('button', {class: 'primary', onclick: () => save(false)}, 'Lưu'))));
+}
+function scMove(k) {
+  const d = sc.date;
+  sc.date = sc.mode === 'day' ? DateUtil.add(d, k) : sc.mode === 'week' ? DateUtil.add(d, 7 * k) : sc.mode === 'month' ? DateUtil.addMonths(d, k) : DateUtil.addMonths(d, 12 * k);
+  render();
+}
+function goDay(d) {
+  sc.mode = 'day'; sc.date = d; render();
+  const n = Sched.day(S, Sched.prepare(S), today, d).due.length;
+  if (n > Sched.MAX_DAY_LOAD) toast(`⚠️ Ngày ${fmt(d)} có ${n} việc — khá nhiều, cân nhắc dời bớt`);
+}
+function goMonth(y, m) { const ym = `${y}-${pad2(m)}`; sc.mode = 'month'; sc.date = today.slice(0, 7) === ym ? today : ym + '-01'; render(); }
+function scDays(P, pred, from, to) {
+  const out = [];
+  for (let d = from; d <= to; d = DateUtil.add(d, 1)) { const x = Sched.day(S, P, today, d); out.push({date: d, due: x.due.filter(pred), span: x.span.filter(pred), all: x.due.length}); }
+  return out;
+}
+function scStatsT(t, label) {
+  const pct = t.total ? Math.round(t.done / t.total * 100) : 0;
+  return h('div', {class: 'card sc-stats'}, h('div', {class: 'pstats'}, pstat(t.total, 'Tổng số việc'), pstat(t.done, 'Đã hoàn thành'), pstat(t.pending, 'Chưa hoàn thành'), pstat(t.overdue, 'Quá hạn')),
+    barBlock(`${label}: ${t.done}/${t.total} (${pct}%)`, pct));
+}
+const scStats = (list, label) => scStatsT(Sched.tally(list), label);
+function scTop() {
+  const d = sc.date, mon = DateUtil.weekStart(d);
+  const title = sc.mode === 'day' ? `${DOWF[new Date(d + 'T00:00:00Z').getUTCDay()]} · ${fmt(d)}${d === today ? ' · Hôm nay' : ''}`
+    : sc.mode === 'week' ? `Tuần ${DateUtil.isoWeek(d)} · ${fmtS(mon)} – ${fmt(DateUtil.add(mon, 6))}`
+    : sc.mode === 'month' ? `Tháng ${+d.slice(5, 7)}/${d.slice(0, 4)}` : `Năm ${d.slice(0, 4)}`;
+  const tabs = h('div', {class: 'sc-tabs'}, SC_MODES.map(([k, l]) => h('button', {class: sc.mode === k ? 'active' : '', 'data-mode': k, onclick: () => { sc.mode = k; render(); }}, l)));
+  const bar = h('div', {class: 'sc-bar'},
+    h('button', {'aria-label': 'Trước', 'data-nav': 'prev', onclick: () => scMove(-1)}, '◀'),
+    h('b', {class: 'sc-title'}, title),
+    h('button', {'aria-label': 'Sau', 'data-nav': 'next', onclick: () => scMove(1)}, '▶'),
+    h('button', {class: 'primary', 'data-nav': 'today', onclick: () => { sc.date = today; render(); }}, 'Hôm nay'),
+    h('input', {type: 'date', class: 'sc-date', value: d, 'aria-label': 'Chọn ngày', onchange: e => { if (DateUtil.valid(e.target.value)) { sc.date = e.target.value; render(); } }}));
+  const sel = h('select', {'aria-label': 'Lọc theo thư mục hoặc kế hoạch', onchange: e => { sc.folder = e.target.value; render(); }}, h('option', {value: ''}, '📚 Tất cả thư mục / kế hoạch'));
+  const walk = (pid, depth) => kids(pid).filter(k => k.type === 'folder').forEach(f => { sel.append(h('option', {value: f.id}, '  '.repeat(depth) + (f.plan ? '🗓 ' : '📁 ') + f.title)); walk(f.id, depth + 1); });
+  walk(null, 0); sel.value = sc.folder;
+  const filters = h('div', {class: 'sc-filters'}, SC_FILTERS.map(([k, l]) => h('span', {class: 'chip btn' + (sc.filter === k ? ' active' : ''), 'data-filter': k, onclick: () => { sc.filter = k; render(); }}, l)), sel);
+  return h('div', {class: 'card'}, h('h2', {}, '📅 LỊCH TRÌNH'), tabs, bar, filters);
+}
+function scTimeline(timed) {
+  const H = 56, lay = Sched.layout(timed);
+  const h0 = Math.max(0, Math.min(6, Math.floor(Math.min(...lay.map(x => x.s)) / 60)));
+  const h1 = Math.min(24, Math.max(22, Math.ceil(Math.max(...lay.map(x => x.e)) / 60)));
+  const wrap = h('div', {class: 'sc-tl', style: `height:${(h1 - h0) * H}px`});
+  for (let i = h0; i < h1; i++) wrap.append(h('div', {class: 'sc-hr', style: `top:${(i - h0) * H}px;height:${H}px`}, h('span', {}, pad2(i) + ':00')));
+  lay.forEach(x => {
+    const o = x.o, dn = Sched.isDone(o), n = S.nodes[o.id];
+    const cb = h('input', {type: 'checkbox', 'aria-label': 'Hoàn thành'}); cb.checked = dn;
+    if (!scCan(o)) { cb.disabled = true; cb.title = o.kind === 'daily' ? 'Việc hằng ngày chỉ đánh dấu được trong ngày hôm nay' : `Chưa đến ngày bắt đầu (${fmt(o.start)})`; }
+    cb.addEventListener('change', () => toggleTask(o.id));
+    const w = 100 / x.cols;
+    wrap.append(h('div', {class: 'sc-ev st-' + o.state + (dn ? ' isdone' : ''), 'data-id': o.id, 'data-date': o.date, 'data-time': o.time,
+      style: `top:${(x.s - h0 * 60) * H / 60}px;height:${Math.max((x.e - x.s) * H / 60, 30) - 2}px;left:calc(46px + (100% - 50px) * ${x.col * w / 100});width:calc((100% - 50px) * ${w / 100} - 2px)`},
+      cb, h('div', {class: 'evb', onclick: () => scDetail(o)}, h('b', {}, Sched.clock(o)), h('span', {}, ' ' + n.title), scLate(o) ? h('em', {}, ' · quá giờ') : null)));
+  });
+  if (sc.date === today) {
+    const nm = Sched.hm(nowHM());
+    if (nm >= h0 * 60 && nm <= h1 * 60) wrap.append(h('div', {class: 'sc-now', style: `top:${(nm - h0 * 60) * H / 60}px`}, h('i', {})));
+  }
+  return h('div', {class: 'card sc-timeline'}, h('h2', {style: 'padding:6px 8px 4px'}, '🕒 Theo giờ'), wrap);
+}
+function scDay(box, P, pred) {
+  const x = Sched.day(S, P, today, sc.date), due = x.due.filter(pred), span = x.span.filter(pred);
+  box.append(scStats(due, 'Tiến độ ngày'));
+  if (x.due.length > Sched.MAX_DAY_LOAD) box.append(h('div', {class: 'banner sc-load', style: 'cursor:default'}, `⚠️ Ngày này có ${x.due.length} việc đến hạn (nhiều hơn ${Sched.MAX_DAY_LOAD}). Cân nhắc dời bớt sang ngày khác.`));
+  box.append(h('button', {class: 'primary sc-add', onclick: () => scAddQuick(sc.date)}, '➕ Thêm việc vào ngày này'));
+  const timed = due.filter(o => o.time), allDay = due.filter(o => !o.time);
+  const c1 = h('div', {class: 'card list sc-due'}, h('h2', {style: 'padding:6px 8px 0'}, timed.length ? 'Cả ngày / chưa đặt giờ' : 'Công việc cần hoàn thành'));
+  if (!due.length) c1.append(h('div', {class: 'empty'}, x.due.length ? 'Không có công việc khớp bộ lọc.' : 'Ngày này chưa có công việc nào.'));
+  allDay.forEach(o => c1.append(scRow(o)));
+  if (!timed.length && due.length) c1.append(h('div', {class: 'hint', style: 'padding:0 8px 6px'}, '💡 Bấm vào một việc → "Đặt giờ" để xem theo dòng thời gian như lịch.'));
+  if (allDay.length || !timed.length) box.append(c1);
+  if (timed.length) box.append(scTimeline(timed));
+  if (span.length) {
+    const c2 = h('div', {class: 'card list sc-span'}, h('h2', {style: 'padding:6px 8px 0'}, 'Đang trong thời gian thực hiện'), h('div', {class: 'hint', style: 'padding:0 8px'}, 'Việc nhiều ngày: chỉ tính vào tổng số việc ở ngày hạn chót.'));
+    span.forEach(o => c2.append(scRow(o)));
+    box.append(c2);
+  }
+}
+function scWeek(box, P, pred) {
+  const mon = DateUtil.weekStart(sc.date), days = scDays(P, pred, mon, DateUtil.add(mon, 6));
+  box.append(scStats(days.flatMap(x => x.due), 'Tiến độ tuần'));
+  const g = h('div', {class: 'sc-week'});
+  days.forEach(x => {
+    const n = x.due.length, heavy = x.all > Sched.MAX_DAY_LOAD, lv = !x.all ? '' : heavy ? ' l3' : x.all >= 4 ? ' l2' : ' l1';
+    const body = h('div', {class: 'sc-wb'});
+    if (!n && !x.span.length) body.append(h('div', {class: 'muted'}, x.all ? 'Không khớp bộ lọc' : 'Trống'));
+    x.due.slice(0, 6).forEach(o => body.append(scMini(o)));
+    if (n > 6) body.append(h('div', {class: 'muted', style: 'cursor:pointer', onclick: () => goDay(x.date)}, `+${n - 6} việc nữa…`));
+    x.span.slice(0, 3).forEach(o => body.append(scMini(o)));
+    g.append(h('div', {class: 'sc-wd' + lv + (x.date === today ? ' today' : ''), 'data-date': x.date},
+      h('button', {class: 'sc-wh', onclick: () => goDay(x.date)}, h('b', {}, `${dowOf(x.date)} ${fmtS(x.date)}`), h('span', {class: 'badge' + (heavy ? ' over' : n ? ' up' : '')}, heavy ? `⚠️ ${n}` : String(n))), body));
+  });
+  box.append(g);
+}
+function scCell(x) {
+  const n = x.due.length, heavy = x.all > Sched.MAX_DAY_LOAD, done = x.due.filter(Sched.isDone).length;
+  const cls = !n ? '' : x.due.some(o => o.state === 'overdue') ? ' st-overdue' : done === n ? ' st-done' : x.due.some(o => o.state === 'today') ? ' st-today' : ' st-upcoming';
+  const c = h('div', {class: 'sc-mc' + cls + (x.date === today ? ' today' : '') + (x.date === sc.date ? ' sel' : ''), 'data-date': x.date, tabindex: '0', role: 'button',
+    onclick: () => goDay(x.date), onkeydown: e => { if (e.key === 'Enter') goDay(x.date); }},
+    h('div', {class: 'mc-h'}, h('b', {}, String(+x.date.slice(8))), n ? h('span', {class: 'mc-n' + (heavy ? ' heavy' : '')}, heavy ? '⚠️' + n : String(n)) : null));
+  const tt = h('div', {class: 'mc-titles'});
+  x.due.slice(0, 2).forEach(o => tt.append(h('div', {class: 'mc-t st-' + o.state}, (o.time ? o.time + ' ' : '') + scName(o))));
+  if (n > 2) tt.append(h('div', {class: 'mc-more'}, `+${n - 2}`));
+  c.append(tt);
+  if (x.span.length) c.append(h('div', {class: 'mc-sp', title: 'Việc nhiều ngày đang thực hiện'}, '↪' + x.span.length));
+  return c;
+}
+function scMonth(box, P, pred) {
+  const ym = sc.date.slice(0, 7), first = ym + '-01', dim = DateUtil.daysInMonth(first), off = DateUtil.dowIdx(first);
+  const days = scDays(P, pred, first, `${ym}-${pad2(dim)}`);
+  box.append(scStats(days.flatMap(x => x.due), 'Tiến độ tháng'));
+  const g = h('div', {class: 'sc-month'}, h('div', {class: 'dow'}, 'Tuần'), ['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN'].map(x => h('div', {class: 'dow'}, x)));
+  const cells = []; for (let i = 0; i < off; i++) cells.push(null);
+  days.forEach(x => cells.push(x)); while (cells.length % 7) cells.push(null);
+  for (let r = 0; r < cells.length / 7; r++) {
+    const row = cells.slice(r * 7, r * 7 + 7), ref = row.find(Boolean).date;
+    g.append(h('button', {class: 'sc-wk', title: 'Xem lịch tuần', 'data-week': ref, onclick: () => { sc.mode = 'week'; sc.date = ref; render(); }}, 'T' + DateUtil.isoWeek(ref)));
+    row.forEach(x => g.append(x ? scCell(x) : h('div', {class: 'sc-mc empty'})));
+  }
+  box.append(g);
+}
+function scYear(box, P, pred) {
+  const y = +sc.date.slice(0, 4), ms = Sched.year(S, P, today, y, pred);
+  const tot = ms.reduce((a, m) => ({total: a.total + m.total, done: a.done + m.done, pending: a.pending + m.pending, overdue: a.overdue + m.overdue}), {total: 0, done: 0, pending: 0, overdue: 0});
+  box.append(scStatsT(tot, 'Tiến độ năm'));
+  const chart = h('div', {class: 'sc-chart', role: 'img', 'aria-label': 'Biểu đồ mức độ hoàn thành theo tháng'});
+  ms.forEach((m, i) => {
+    const p = m.total ? Math.round(m.done / m.total * 100) : 0;
+    chart.append(h('div', {class: 'sc-col', 'data-month': i + 1, title: `Tháng ${i + 1}: ${m.done}/${m.total} việc (${p}%)`, onclick: () => goMonth(y, i + 1)},
+      h('div', {class: 'v'}, m.total ? p + '%' : '–'), h('div', {class: 'bw'}, h('i', {style: `height:${p}%`})), h('div', {class: 'l'}, String(i + 1))));
+  });
+  box.append(h('div', {class: 'card'}, h('h2', {}, 'Mức độ hoàn thành theo tháng'), chart));
+  const grid = h('div', {class: 'sc-years'});
+  ms.forEach((m, i) => {
+    const p = m.total ? Math.round(m.done / m.total * 100) : 0;
+    grid.append(h('div', {class: 'sc-ym' + (`${y}-${pad2(i + 1)}` === today.slice(0, 7) ? ' cur' : ''), 'data-month': i + 1, tabindex: '0', role: 'button', onclick: () => goMonth(y, i + 1), onkeydown: e => { if (e.key === 'Enter') goMonth(y, i + 1); }},
+      h('b', {}, `Tháng ${i + 1}`), h('div', {class: 'big'}, `${m.total} việc`),
+      h('div', {class: 'muted'}, `✅ ${m.done} · ⏳ ${m.pending}${m.overdue ? ` · ⚠️ ${m.overdue}` : ''}`),
+      h('div', {class: 'bar', style: 'margin-top:6px'}, h('i', {style: `width:${p}%`}))));
+  });
+  box.append(grid);
+}
+function scLegend() {
+  return h('div', {class: 'card'}, h('div', {class: 'legend', style: 'margin-top:0'},
+    [['var(--done)', 'Hoàn thành / xong trễ'], ['var(--fail)', 'Quá hạn / bỏ lỡ'], ['var(--warn)', 'Đến hạn hôm nay'], ['var(--accent)', 'Sắp tới / đang thực hiện']].map(([c, l]) => h('span', {}, h('i', {style: `background:${c}`}), l)),
+    h('span', {}, '↪ việc nhiều ngày đang thực hiện')));
+}
+function renderSchedule() {
+  const box = $('#content'); box.replaceChildren();
+  if (!DateUtil.valid(sc.date)) sc.date = today;
+  if (sc.folder && !S.nodes[sc.folder]) sc.folder = '';
+  const P = Sched.prepare(S), pred = Sched.pred(S, sc.filter, sc.folder);
+  box.append(scTop());
+  const over = Sched.overdueTasks(S, P, today);
+  if (over.length) box.append(h('div', {class: 'banner sc-over', onclick: () => { sc.filter = 'overdue'; sc.mode = 'month'; sc.date = over.map(n => Engine.tEnd(n)).sort()[0]; render(); }}, `⚠️ ${over.length} công việc kế hoạch đang quá hạn — chạm để xem`));
+  const up = Sched.upcoming(S, P, today, 7);
+  if (up.length) box.append(h('details', {class: 'card sc-upcoming', open: scUpOpen === null ? window.innerWidth > 820 : scUpOpen, ontoggle: e => { scUpOpen = e.target.open; }},
+    h('summary', {style: 'cursor:pointer;font-weight:700'}, `⏳ Sắp đến hạn (7 ngày tới) · ${up.length} ngày`),
+    h('div', {class: 'sc-up'}, up.map(u => h('span', {class: 'chip btn', 'data-date': u.date, onclick: () => goDay(u.date)}, `${dowOf(u.date)} ${fmtS(u.date)} · ${u.n}${u.heavy ? ' ⚠️' : ''}`)))));
+  ({day: scDay, week: scWeek, month: scMonth, year: scYear})[sc.mode](box, P, pred);
+  box.append(scLegend());
+}
+
 /* ---------- Streak view ---------- */
 function renderStreak() {
   const box = $('#content'); box.replaceChildren();
@@ -973,7 +1483,7 @@ function renderStreak() {
 function render() {
   if (cur && !S.nodes[cur]) cur = null;
   applyTheme(); renderChips(); renderTree();
-  if (view === 'streak') renderStreak(); else renderNotes();
+  if (view === 'streak') renderStreak(); else if (view === 'schedule') renderSchedule(); else renderNotes();
 }
 
 /* ---------- Drawer, toolbar, backup ---------- */
@@ -983,6 +1493,7 @@ $('#overlay').onclick = closeDrawer;
 $('#btnTheme').onclick = () => { S.settings.theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'; save(); render(); };
 $('#btnMode').onclick = () => { S.settings.mode = !S.settings.mode; save(); render(); toast(S.settings.mode ? 'Đã bật chế độ hoàn thành' : 'Đã tắt chế độ hoàn thành (dữ liệu vẫn được giữ)'); };
 $('#btnAddRoot').onclick = () => { closeDrawer(); addTo(null, 'folder'); };
+$('#btnSched').onclick = () => { closeDrawer(); view = 'schedule'; query = ''; $('#search').value = ''; render(); };
 $('#search').addEventListener('input', e => { query = e.target.value.trim(); view = 'notes'; renderChips(); renderNotes(); });
 $('#btnExport').onclick = () => {
   const blob = new Blob([JSON.stringify(S, null, 2)], {type: 'application/json'});
@@ -1005,7 +1516,7 @@ $('#fileIn').addEventListener('change', async e => {
 /* ---------- Day rollover ---------- */
 function checkDay() {
   const t = DateUtil.today();
-  if (t !== today) { today = t; calMonth = t.slice(0, 7); commit(); toast('Sang ngày mới ' + t.split('-').reverse().join('/')); }
+  if (t !== today) { if (sc.date === today) sc.date = t; today = t; calMonth = t.slice(0, 7); commit(); toast('Sang ngày mới ' + t.split('-').reverse().join('/')); }
 }
 setInterval(checkDay, 15000);
 document.addEventListener('visibilitychange', () => { if (!document.hidden) checkDay(); });
@@ -1013,7 +1524,7 @@ window.addEventListener('focus', checkDay);
 
 /* ---------- Init ---------- */
 S = load(); sync(); save(); render();
-window.__app = {Engine, get state() { return S; }, toggleTask, addNode, moveNode, removeNode, toggleDaily, compute: () => Streak.compute(S.required, S.log, today, S.doneOn)};
+window.__app = {Engine, Sched, commit, get sc() { return sc; }, get state() { return S; }, toggleTask, addNode, moveNode, removeNode, toggleDaily, compute: () => Streak.compute(S.required, S.log, today, S.doneOn)};
 })();
 </script>
 </body>
