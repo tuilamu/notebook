@@ -1526,6 +1526,7 @@ window.addEventListener('focus', checkDay);
 S = load(); sync(); save(); render();
 window.__app = {Engine, Sched, commit, get sc() { return sc; }, get state() { return S; }, toggleTask, addNode, moveNode, removeNode, toggleDaily, compute: () => Streak.compute(S.required, S.log, today, S.doneOn)};
 })();
-    <script type="module" src="./app.js"></script>
+<script type="module" src="./app.js"></script>
+<script type="module" src="./test-supabase.js"></script>
 </body>
 </html>
